@@ -24,7 +24,7 @@ Far scegliere Ingromoda per la propria occasione e portare il visitatore a un co
 
 ## Positioning
 
-Boutique a Palermo da oltre 40 anni, per uomo e donna, specializzata in abiti da cerimonia "unici e originali" e nella linea curvy, con abiti per tutte le tasche (donna 38-70, uomo 44-78; il reparto bambino non c'è più dal novembre 2026), con personal shopper, presenza quotidiana in TV, dirette Facebook e videochiamate. Promessa: "farvi sentire sempre al centro dell'attenzione".
+Boutique a Palermo da oltre 40 anni, per uomo e donna, specializzata in abiti da cerimonia "unici e originali" e nella linea curvy, con abiti per tutte le tasche (donna 40-72, uomo 44-76; il reparto bambino non c'è più dal novembre 2026), con personal shopper, presenza quotidiana in TV, dirette Facebook e videochiamate. Promessa: "farvi sentire sempre al centro dell'attenzione".
 
 ## Operating Context
 

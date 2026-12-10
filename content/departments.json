@@ -1,17 +1,22 @@
 {
-  "_note": "Reparti Donna e Uomo (il reparto Bambino è stato tolto il 18/11/2026 su richiesta del cliente). Testi dal vecchio sito, uniformati al 'voi'; linea curvy, foto e video dal materiale inviato dal cliente (novembre 2026). Le categorie senza foto ('images' vuoto) mostrano solo testo: con 'items' l'elenco dei capi, altrimenti le taglie.",
+  "_note": "Reparti Donna e Uomo (il reparto Bambino è stato tolto il 18/11/2026 su richiesta del cliente). Testi dal vecchio sito, uniformati al 'voi'; linea curvy, foto e video dal materiale inviato dal cliente (novembre 2026). Le categorie senza foto ('images' vuoto) mostrano solo testo: con 'items' l'elenco dei capi, altrimenti le taglie. Il 10/12/2026 testi di Donna (apertura, accessori) e Uomo (apertura, vestibilità, linea curvy) sostituiti con quelli scritti dal cliente; taglie donna 40-72, uomo 44-76.",
   "donna": {
     "slug": "donna",
     "title": "Abbigliamento Donna",
     "seo": {
       "title": "Abbigliamento donna e abiti da cerimonia a Palermo",
-      "description": "Abiti da cerimonia, casual e linea curvy per donna a Palermo, dalla taglia 38 alla 70, con le nostre personal shopper. Chiedete disponibilità su WhatsApp."
+      "description": "Abiti da cerimonia, casual e moda curvy per donna a Palermo, dalla taglia 40 alla 72, con le nostre personal shopper. Chiedete disponibilità su WhatsApp."
     },
-    "intro": "Dai classici look di tutti i giorni, ideali per il lavoro, ai capi più ricercati e originali per le occasioni in cui volete uscire dai soliti schemi: un assortimento ampio e completo, per un guardaroba nuovo e tutto vostro.",
+    "intro": [
+      "Dall'eleganza essenziale dei look pensati per il lavoro e la quotidianità, alle proposte più ricercate e originali per chi ama distinguersi e sperimentare nuovi abbinamenti.",
+      "Da Ingromoda troverete un assortimento ampio e versatile, con capi selezionati per soddisfare ogni esigenza di stile, senza rinunciare a comfort, qualità e personalità."
+    ],
     "sizes": {
-      "from": "38",
-      "to": "70",
-      "text": "Tutti i nostri capi sono disponibili dalla taglia 38 alla 70, anche nei vari drop, cioè nelle diverse vestibilità."
+      "from": "40",
+      "to": "72",
+      "text": [
+        "Tutti i nostri capi sono disponibili dalla taglia 40 alla 72, anche nei vari drop, cioè nelle diverse vestibilità."
+      ]
     },
     "heroImage": "d-piume",
     "brands": "Tra le collezioni in negozio anche Laura Biagiotti e Romeo Gigli.",
@@ -68,7 +73,9 @@
         "id": "accessori",
         "label": "Accessori",
         "text": [
-          "Per completare un look e renderlo perfetto servono gli accessori giusti: borse, collane, orecchini, foulard, bracciali, occhiali da sole e molto altro. Con i nostri suggerimenti diventate vere icone di stile."
+          "Per completare un look e renderlo davvero speciale, sono gli accessori giusti a fare la differenza. Da Ingromoda troverete una selezione curata di borse, collane, orecchini, foulard, bracciali e tanti altri dettagli capaci di valorizzare ogni outfit.",
+          "Lasciatevi ispirare dai nostri suggerimenti e dalla nostra consulenza per creare abbinamenti armoniosi, esprimere la vostra personalità e aggiungere un tocco unico a ogni look.",
+          "Perché sono gli accessori giusti a trasformare un semplice outfit in uno stile inconfondibile."
         ],
         "images": [],
         "message": "Ciao, vorrei informazioni sugli accessori donna.",
@@ -79,7 +86,8 @@
           "Foulard",
           "Bracciali",
           "Occhiali da sole"
-        ]
+        ],
+        "subtitle": "il dettaglio che fa la differenza"
       }
     ],
     "videos": [
@@ -108,13 +116,21 @@
     "title": "Abbigliamento Uomo",
     "seo": {
       "title": "Abbigliamento uomo, smoking e abiti da cerimonia a Palermo",
-      "description": "Abiti da cerimonia e smoking, casual, sportswear e linea curvy per uomo a Palermo, dalla taglia 44 alla 78. Chiedete disponibilità su WhatsApp."
+      "description": "Abiti da cerimonia e smoking, casual, sportswear e moda curvy per uomo a Palermo, dalla taglia 44 alla 76. Chiedete disponibilità su WhatsApp."
     },
-    "intro": "Il nostro assortimento per uomo è pensato per chi ama vestire casual, con capi comodi e pratici per tutti i giorni; per chi cerca un modo di vestire raffinato, curato in ogni dettaglio, dalla cravatta al pantalone; e per chi vuole uno sportswear con t-shirt, felpe e pantaloni da jogging.",
+    "intro": [
+      "Da Ingromoda ogni uomo può trovare il proprio stile. Il nostro assortimento spazia dall'abbigliamento casual, con capi pratici e confortevoli per il quotidiano, alle proposte più eleganti e raffinate, curate in ogni dettaglio, fino allo sportswear, con T-shirt, felpe e pantaloni per il tempo libero.",
+      "Una selezione ampia e versatile, pensata per accompagnarvi in ogni momento della giornata, con proposte che coniugano comfort, qualità e stile contemporaneo."
+    ],
     "sizes": {
       "from": "44",
-      "to": "78",
-      "text": "Tutti i nostri capi sono disponibili dalla taglia 44 alla 78, anche nei vari drop, cioè nelle diverse vestibilità. Con il supporto del nostro staff scoprite gli abiti che più si avvicinano al vostro modo di essere."
+      "to": "76",
+      "title": "Vestibilità per tutti",
+      "text": [
+        "Crediamo che l'eleganza e il piacere di vestirsi bene non debbano avere limiti di taglia. Per questo proponiamo un'ampia gamma di vestibilità, dalla taglia 44 alla 76, con differenti drop per adattarsi al meglio alle diverse corporature.",
+        "Il nostro staff è a vostra disposizione per accompagnarvi nella scelta dei capi, individuando modelli e vestibilità che valorizzino la vostra figura e rispecchino il vostro stile.",
+        "Da Ingromoda ogni uomo trova il piacere di vestirsi secondo la propria personalità, senza rinunciare a comfort ed eleganza."
+      ]
     },
     "heroImage": "u-smoking",
     "categories": [
@@ -142,7 +158,7 @@
           "Per chi desidera un abbigliamento sportswear: t-shirt, felpe, pantaloni da jogging e capi pensati per il tempo libero e il mondo dello sport. Tra i marchi in negozio anche Navigare."
         ],
         "images": [
-          "u-casual"
+          "u-navigare"
         ],
         "message": "Ciao, vorrei informazioni sui capi casual e sportswear uomo."
       },
@@ -150,11 +166,14 @@
         "id": "curvy",
         "label": "Linea curvy",
         "text": [
-          "Siamo specializzati nella linea curvy anche per l'uomo: la moda deve essere accessibile a tutti, indipendentemente dalla taglia.",
-          "Maglieria, camicie, pantaloni e completi eleganti pensati per far sentire a proprio agio chi li indossa, valorizzando la propria fisicità."
+          "Da Ingromoda crediamo che la moda debba essere espressione di personalità e libertà, senza distinzioni di taglia. Per questo dedichiamo particolare attenzione alla linea Curvy uomo, con collezioni pensate per valorizzare ogni fisicità e offrire il massimo comfort senza rinunciare allo stile.",
+          "Maglieria, camicie, pantaloni e completi eleganti: un'ampia selezione di proposte per ogni occasione, dalle giornate informali agli appuntamenti più importanti.",
+          "Dalla taglia 44 alla 76: una gamma di taglie e vestibilità studiata per rispondere alle diverse esigenze, perché ogni uomo possa trovare il capo giusto per sé e sentirsi sempre a proprio agio.",
+          "Il nostro staff è a vostra disposizione per consigliarvi e accompagnarvi nella scelta della vestibilità più adatta. Venite a trovarci in negozio o contattateci su WhatsApp: saremo felici di aiutarvi a trovare il vostro stile."
         ],
         "images": [],
-        "message": "Ciao, vorrei informazioni sulla linea curvy uomo."
+        "message": "Ciao, vorrei informazioni sulla linea curvy uomo.",
+        "subtitle": "Uomo Curvy: stile e vestibilità senza limiti"
       },
       {
         "id": "accessori",
@@ -174,6 +193,7 @@
           "Occhiali da sole"
         ]
       }
-    ]
+    ],
+    "tagline": "Stile, qualità e personalità"
   }
 }

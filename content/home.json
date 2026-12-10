@@ -1,8 +1,8 @@
 {
-  "_note": "Testi della home, scena per scena, col 'voi'. Aggiornati il 18/11/2026 con le richieste del cliente (oltre 40 anni, solo uomo e donna, linea curvy, dirette social, spot). Le immagini sono id di content/media.json.",
+  "_note": "Testi della home, scena per scena, col 'voi'. Aggiornati il 18/11/2026 e il 10/12/2026 con i testi scritti dal cliente (documento 'MODIFICHE SITO'). Le immagini sono id di content/media.json.",
   "seo": {
     "title": "Abiti da cerimonia e linea curvy a Palermo | Ingromoda",
-    "description": "Da oltre 40 anni a Palermo: abiti da cerimonia e casual per uomo e donna, specializzati nella linea curvy. Abiti per tutte le tasche. Viale Regione Siciliana 4325."
+    "description": "Da oltre 40 anni a Palermo: abiti da cerimonia e casual per uomo e donna, specializzati nella moda curvy (donna 40-72, uomo 44-76). Viale Regione Siciliana 4325."
   },
   "hero": {
     "title": "Abiti alla moda per tutte le occasioni a Palermo",
@@ -18,35 +18,32 @@
     }
   },
   "generations": {
-    "title": "Dal cartamodello alla tendenza",
-    "illuminated": "I nostri capi uniscono l'eleganza classica delle linee sartoriali italiane alle tendenze di oggi, per un look sempre ricercato e attuale.",
-    "body": "Il negozio è da anni un punto di riferimento a Palermo per gli abiti da cerimonia e il casual, uomo e donna. Siamo specializzati nella linea curvy, uomo e donna, e abbiamo abiti per tutte le tasche: Ingromoda vi accompagna in ogni momento della giornata e per tutte le occasioni.",
-    "image": "d-blu",
-    "patternLabels": [
-      "CORPINO DAVANTI",
-      "TAGLIARE 2 IN TESSUTO",
-      "GONNA",
-      "DRITTOFILO",
-      "PINCE",
-      "MARGINE DI CUCITURA 1,5 CM"
-    ]
+    "eyebrow": "Ingromoda",
+    "title": "Eleganza e stile per ogni occasione",
+    "lead": "Da Ingromoda, la tradizione della sartorialità italiana incontra lo stile contemporaneo, dando vita a collezioni che valorizzano ogni personalità con eleganza, qualità e ricercatezza.",
+    "paragraphs": [
+      "Da anni siamo un punto di riferimento a Palermo per l'abbigliamento uomo e donna, con una selezione accurata di capi da cerimonia e abbigliamento casual, pensati per accompagnarvi in ogni momento della giornata.",
+      "La nostra particolare attenzione alla moda curvy, sia uomo che donna, nasce dalla convinzione che lo stile non abbia taglie né confini: ogni persona merita di sentirsi elegante, sicura di sé e a proprio agio.",
+      "Proponiamo un'ampia scelta di modelli, vestibilità e fasce di prezzo, perché crediamo che vestirsi con gusto e qualità debba essere un piacere accessibile a tutti."
+    ],
+    "closing": "Ingromoda: il piacere di vestirsi bene, con stile, in ogni occasione.",
+    "image": "d-blu"
   },
   "curvy": {
     "eyebrow": "Uomo e donna",
-    "title": "Specializzati nella linea curvy",
-    "lead": "Vestire alla moda e sentirsi bene è possibile a qualunque taglia.",
-    "body": "La nostra linea curvy è pensata per valorizzare la vostra figura, per lei e per lui, dalla cerimonia al casual. Le nostre personal shopper vi aiutano a trovare il capo e la vestibilità giusti.",
+    "title": "La moda Curvy",
+    "lead": "Per noi, lo stile non ha taglia. Sentirsi belli, eleganti e a proprio agio è un piacere che tutti meritano di vivere.",
     "sizes": [
       {
         "label": "Donna",
-        "from": "38",
-        "to": "70",
+        "from": "40",
+        "to": "72",
         "href": "/donna#curvy"
       },
       {
         "label": "Uomo",
         "from": "44",
-        "to": "78",
+        "to": "76",
         "href": "/uomo#curvy"
       }
     ],
@@ -54,7 +51,13 @@
     "cta": {
       "label": "Chiedete la vostra taglia",
       "message": "Ciao, vorrei informazioni sulla linea curvy."
-    }
+    },
+    "subtitle": "eleganza senza limiti di taglia",
+    "paragraphs": [
+      "La nostra selezione Curvy, dedicata a uomo e donna, nasce per esaltare ogni silhouette e valorizzare la personalità di ciascuno, con proposte che spaziano dall'eleganza della cerimonia alla versatilità del casual.",
+      "Grazie alla consulenza delle nostre personal shopper, sarete accompagnati nella scelta dei capi e delle vestibilità più adatte, per trovare sempre il look che vi rappresenta e vi fa sentire al meglio."
+    ],
+    "closing": "Perché la vera eleganza non è una questione di taglia, ma di sentirsi bene con se stessi."
   },
   "occasions": {
     "title": "Per quale occasione?",
@@ -64,7 +67,13 @@
         "id": "matrimonio",
         "label": "Matrimonio e cerimonia",
         "short": "Matrimonio",
-        "text": "Per chi si sposa, per i testimoni, per gli invitati: abiti lunghi e corti, tailleur e completi di alta sartoria, con gli accessori giusti.",
+        "title": "Matrimonio e Cerimonia",
+        "subtitle": "l'eleganza di ogni occasione speciale",
+        "text": [
+          "Ogni cerimonia merita un look indimenticabile. Che siate protagonisti del grande giorno, testimoni o invitati, da Ingromoda troverete la proposta perfetta per vivere ogni occasione con eleganza e raffinatezza.",
+          "Una selezione esclusiva di abiti lunghi e corti, tailleur e completi dalle linee sartoriali, per valorizzare ogni silhouette. A completare ogni outfit, una ricercata scelta di accessori, rendendolo curato in ogni dettaglio.",
+          "Da Ingromoda, ogni occasione speciale diventa l'occasione giusta per distinguersi con eleganza."
+        ],
         "image": "d-azzurro",
         "message": "Ciao, cerco un abito per un matrimonio."
       },
@@ -72,7 +81,11 @@
         "id": "comunione",
         "label": "Comunione",
         "short": "Comunione",
-        "text": "Per genitori, padrini, madrine e invitati: abiti e completi eleganti, adatti a una cerimonia di giorno.",
+        "title": "Comunione",
+        "subtitle": "",
+        "text": [
+          "Per genitori, padrini, madrine e invitati: abiti e completi eleganti, adatti a una cerimonia di giorno."
+        ],
         "image": "d-cintura",
         "message": "Ciao, cerco un abito per una comunione."
       },
@@ -80,7 +93,11 @@
         "id": "laurea",
         "label": "Laurea",
         "short": "Laurea",
-        "text": "Il tailleur o il completo per il giorno della proclamazione, e per la festa che viene dopo.",
+        "title": "Laurea",
+        "subtitle": "",
+        "text": [
+          "Il tailleur o il completo per il giorno della proclamazione, e per la festa che viene dopo."
+        ],
         "image": "d-gessato",
         "message": "Ciao, cerco un abito per una laurea."
       },
@@ -88,7 +105,11 @@
         "id": "diciotto",
         "label": "18 anni",
         "short": "18 anni",
-        "text": "Per chi compie diciotto anni e per chi festeggia con lei o con lui: l'abito della serata, scelto con calma.",
+        "title": "18 anni",
+        "subtitle": "",
+        "text": [
+          "Per chi compie diciotto anni e per chi festeggia con lei o con lui: l'abito della serata, scelto con calma."
+        ],
         "image": "d-rosa",
         "message": "Ciao, cerco un abito per una festa di 18 anni."
       },
@@ -96,7 +117,11 @@
         "id": "elegante",
         "label": "Elegante",
         "short": "Elegante",
-        "text": "Smoking, completi e giacche per serate ed eventi formali, curati in ogni dettaglio, dalla cravatta al pantalone.",
+        "title": "Elegante",
+        "subtitle": "",
+        "text": [
+          "Smoking, completi e giacche per serate ed eventi formali, curati in ogni dettaglio, dalla cravatta al pantalone."
+        ],
         "image": "u-smoking",
         "message": "Ciao, cerco un look elegante."
       },
@@ -104,7 +129,11 @@
         "id": "casual",
         "label": "Casual e sportswear",
         "short": "Casual",
-        "text": "Jeans, camicie di lino, t-shirt e felpe: capi comodi e pratici, belli da indossare tutti i giorni.",
+        "title": "Casual e sportswear",
+        "subtitle": "",
+        "text": [
+          "Jeans, camicie di lino, t-shirt e felpe: capi comodi e pratici, belli da indossare tutti i giorni."
+        ],
         "image": "u-casual",
         "message": "Ciao, cerco qualcosa di casual."
       }
@@ -116,28 +145,42 @@
     "steps": [
       {
         "image": "d-gilet",
-        "title": "Dai semplici tailleur",
-        "text": "Si parte dalla linea pulita di un tailleur, nel colore che vi sta meglio."
+        "title": "L'eleganza senza tempo del tailleur",
+        "text": [
+          "A volte, la vera eleganza nasce dalla semplicità. Un tailleur dalle linee pulite e raffinate, scelto nella tonalità che meglio valorizza la vostra personalità, è il punto di partenza per un look sofisticato e senza tempo.",
+          "Perché la semplicità, quando è scelta con gusto, sa farsi notare."
+        ]
       },
       {
         "image": "d-pizzo-gonna",
-        "title": "ai dettagli unici",
-        "text": "Ricami, applicazioni, fiori in tessuto: dettagli scelti stagione per stagione."
+        "title": "Dettagli unici, eleganza senza tempo",
+        "text": [
+          "Sono i dettagli a rendere speciale un abito e a trasformarlo in qualcosa di unico. Ricami raffinati, preziose applicazioni e delicati fiori in tessuto arricchiscono le nostre collezioni, con particolari ricercati selezionati con cura stagione dopo stagione."
+        ]
       },
       {
         "image": "d-strass",
-        "title": "agli abiti lunghi e corti",
-        "text": "Selezionati in base alle tendenze del momento e alla stagione corrente."
+        "title": "Fascino per ogni occasione",
+        "text": [
+          "Dalle linee sofisticate degli abiti lunghi ogni proposta è selezionata con cura per interpretare le tendenze del momento e valorizzare lo stile di ogni donna.",
+          "Collezioni che si rinnovano stagione dopo stagione, tra tessuti ricercati, dettagli preziosi e modelli capaci di esaltare ogni silhouette. Per un look elegante, femminile e sempre attuale, da indossare nelle occasioni più speciali.",
+          "Ogni occasione ha il suo abito. Da Ingromoda troverete quello perfetto per voi."
+        ]
       },
       {
         "image": "d-pizzo-nero",
-        "title": "in raso, pizzo e chiffon",
-        "text": "Materiali di eccellente qualità e la massima cura dei dettagli, per un look davvero impeccabile."
+        "title": "Raso, pizzo e chiffon: la bellezza dei tessuti pregiati",
+        "text": [
+          "La raffinatezza nasce anche dalla scelta dei materiali. Raso luminoso, pizzi delicati e chiffon impalpabili si incontrano in una selezione di capi dove qualità ed eleganza si fondono armoniosamente."
+        ]
       },
       {
         "image": "d-piume",
-        "title": "fino all'abito splendente",
-        "text": "Strass e paillettes per la sera in cui tutti gli occhi sono su di voi."
+        "title": "Abiti luminosi: brillare è una questione di stile",
+        "text": [
+          "Strass scintillanti, paillettes preziose e dettagli luminosi per chi desidera lasciare il segno. Una selezione di abiti pensata per illuminare le serate più speciali, esaltando la femminilità e la personalità di chi li indossa.",
+          "Dalle sfumature più sofisticate ai riflessi più audaci, ogni creazione è un invito a sentirsi protagoniste, con eleganza e carattere."
+        ]
       }
     ],
     "note": "Le nostre personal shopper tengono conto dell'occasione, del vostro stile e della vostra fisicità, per valorizzare la vostra silhouette.",
@@ -153,13 +196,13 @@
       {
         "href": "/donna",
         "title": "Donna",
-        "text": "Dai look di tutti i giorni agli abiti da cerimonia. Linea curvy, dalla taglia 38 alla 70.",
+        "text": "Dai look di tutti i giorni agli abiti da cerimonia. Linea curvy, dalla taglia 40 alla 72.",
         "image": "d-borsa"
       },
       {
         "href": "/uomo",
         "title": "Uomo",
-        "text": "Casual, sportswear e alta sartoria. Linea curvy, dalla taglia 44 alla 78.",
+        "text": "Casual, sportswear e alta sartoria. Linea curvy, dalla taglia 44 alla 76.",
         "image": "u-bordeaux"
       }
     ]

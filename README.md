@@ -75,7 +75,7 @@ Tutti i testi e i dati sono in `content/`, in file JSON e Markdown leggibili, pe
 
 **Barra degli annunci:** in `content/features.json` impostate `enabled`, `start`, `end` (formato ISO con fuso orario), `text`, `linkLabel`, `href`. Fuori dalle date sparisce da sola, senza rifare il deploy.
 
-**Immagini:** dal 18/11/2026 il sito usa solo le foto inviate dal cliente, in `assets/cliente-2026-11/` (le vecchie foto restano in `assets/original/` e `assets/library/` come archivio, non pubblicate). Per aggiungerne una, mettete l'originale in `assets/` (per esempio in una nuova cartella datata), aggiungete una voce in `content/media-map.json` con `id`, `from`, `to`, `alt` in italiano (e `extract` per ritagliare un pannello da un trittico), poi:
+**Immagini:** dal 18/11/2026 il sito usa solo le foto inviate dal cliente, in `assets/cliente-2026-11/` e `assets/cliente-2026-12/` (le vecchie foto restano in `assets/original/` e `assets/library/` come archivio, non pubblicate). Per aggiungerne una, mettete l'originale in `assets/` (per esempio in una nuova cartella datata), aggiungete una voce in `content/media-map.json` con `id`, `from`, `to`, `alt` in italiano (e `extract` per ritagliare un pannello da un trittico), poi:
 
 ```bash
 npm run media

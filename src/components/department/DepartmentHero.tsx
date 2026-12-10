@@ -39,7 +39,14 @@ export function DepartmentHero({ d }: { d: Department }) {
         </SplitReveal>
 
         <div className="dept-body">
-          <p className="t-lead max-w-[44ch] text-ivory">{d.intro}</p>
+          {d.tagline ? <p className="mb-6 font-display text-[clamp(1.5rem,1.15rem+1.2vw,2.2rem)] italic leading-tight text-ivory">{d.tagline}</p> : null}
+          <div className="max-w-[46ch] space-y-4">
+            {d.intro.map((p, i) => (
+              <p key={p.slice(0, 24)} className={i === 0 ? "t-lead text-ivory" : "text-ivory-dim"}>
+                {p}
+              </p>
+            ))}
+          </div>
 
           <div className="mt-12 flex flex-wrap items-end gap-x-10 gap-y-6">
             <p className="flex items-end gap-4 text-ivory">
@@ -55,8 +62,18 @@ export function DepartmentHero({ d }: { d: Department }) {
                 {unit === "anni" ? "anni" : "taglie"}
               </span>
             </p>
-            <p className="max-w-[34ch] text-sm text-ivory-dim">{d.sizes.text}</p>
+            {d.sizes.text.length === 1 && !d.sizes.title ? <p className="max-w-[34ch] text-sm text-ivory-dim">{d.sizes.text[0]}</p> : null}
           </div>
+          {d.sizes.text.length > 1 || d.sizes.title ? (
+            <div className="mt-6 max-w-[48ch] border-l border-magenta-glow pl-5">
+              {d.sizes.title ? <p className="t-label text-ivory">{d.sizes.title}</p> : null}
+              <div className="mt-3 space-y-3 text-sm leading-relaxed text-ivory-dim">
+                {d.sizes.text.map((p) => (
+                  <p key={p.slice(0, 24)}>{p}</p>
+                ))}
+              </div>
+            </div>
+          ) : null}
 
           <div className="mt-10">
             <Button

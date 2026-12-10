@@ -162,6 +162,7 @@ function CategorySection({ c, d, dept, visible, all, onExpand }: { c: Category; 
             <h2 id={`${c.id}-title`} className="t-display text-char">
               {c.label}
             </h2>
+            {c.subtitle ? <p className="mt-3 font-display text-[clamp(1.4rem,1.1rem+1vw,2rem)] italic leading-tight text-char">{c.subtitle}</p> : null}
             <div className="mt-6 space-y-4 text-char-dim">
               {c.text.map((t) => (
                 <p key={t.slice(0, 24)} className="measure">
@@ -199,7 +200,7 @@ function CategorySection({ c, d, dept, visible, all, onExpand }: { c: Category; 
                 <span className="italic">{to}</span>
               </p>
               <p className="text-char-dim">
-                {c.id === "curvy" ? `Linea curvy dalla taglia ${from} alla ${to}.` : `Tutti i capi dalla taglia ${from} alla ${to}.`} Passate in negozio o scriveteci su WhatsApp: vi aiutiamo a trovare la vestibilità giusta.
+                {c.id === "curvy" ? `Linea curvy dalla taglia ${from} alla ${to}.` : `Tutti i capi dalla taglia ${from} alla ${to}.`}
               </p>
             </div>
           )}

@@ -98,3 +98,15 @@ Il cliente ha inviato una cartella con le modifiche ("COSA MODIFICARE DA INGROMO
 - **Immagine di condivisione** rifatta con la nuova copertina accanto al logo.
 - **Klarna** (richiesta del 18/11/2026): una riga in piccolo nel footer di tutte le pagine, in minuscolo e col "voi" del sito: "Con una spesa minima di 300 € potete pagare con Klarna in 3 rate, senza interessi a vostro carico." Il testo è in `content/site.json` (`klarna`). Niente logo Klarna (nessun file ufficiale ricevuto) e niente dati strutturati sui pagamenti, perché non conosciamo gli altri metodi accettati.
 - **Next.js 16.4.3 → 16.4.6** (18/11/2026): la 16.4.3 era segnalata da `npm audit` per due vulnerabilità moderate (GHSA-mfr8-8qww-v76h, GHSA-vc7v-qv4w-wrv8, perdite di dati tra parametri con `use cache`, funzioni che il sito non usa). Con la 16.4.6 l'audit delle dipendenze di produzione è pulito. Restano segnalazioni solo negli strumenti di sviluppo (eslint-config-next, lighthouse), che non finiscono sul sito. Verificato dopo l'aggiornamento: build webpack, controllo dei tipi, lint, schermate a 4 larghezze, navigazione, link, redirect, Lighthouse.
+
+## Aggiornamento del 10/12/2026 (documento "MODIFICHE SITO")
+
+Il cliente ha mandato un documento con 13 modifiche, ognuna accanto alla schermata della sezione da cambiare. Applicate così:
+
+- **Testi del cliente riportati come scritti**, corretti solo nei doppi spazi. Dove il cliente scrive "Titolo: sottotitolo" (per esempio "La moda Curvy: eleganza senza limiti di taglia"), il titolo resta grande e il sottotitolo va su una riga in corsivo sotto: frasi così lunghe non stanno in un titolo display.
+- **Scena 2:** tolto il cartamodello disegnato sulla foto, come chiesto ("lasciando solo foto dell'abito"). La foto si rivela con la luce calda allo scorrere; il testo "Ingromoda – Eleganza e stile per ogni occasione" sostituisce "Dal cartamodello alla tendenza".
+- **Taglie:** donna 40-72, uomo 44-76 ovunque (scena curvy, camerini, reparti, SEO). Sostituiscono 38-70 e 44-78 del vecchio sito.
+- **Cerimonia:** i cinque passi hanno i titoli e i testi del cliente, più lunghi: nella scena bloccata su computer la colonna del testo è più larga e i titoli un po' più piccoli.
+- **Uomo:** sotto il titolo "Stile, qualità e personalità"; il blocco "Vestibilità per tutti" accompagna le taglie con i tre paragrafi del cliente. Linea curvy uomo e accessori donna con i testi nuovi.
+- **Banner Navigare** (nella cartella, non citato nel documento): usato come foto guida di "Casual e sportswear" nella pagina Uomo, dove il testo già cita il marchio.
+- **Chi siamo** non è stato toccato: il documento non lo nomina.

@@ -9,7 +9,7 @@ import { whatsappHref } from "@/lib/site";
 import home from "../../../content/home.json";
 
 /**
- * Scene 3. The house speciality, said plainly: the curvy line, for women and
+ * Scene 3. The house speciality in the client's words: curvy fashion, for women and
  * for men. The size ranges are set like a playbill (from / to) and each one
  * leads to its department; the photo sits under its own small spotlight.
  */
@@ -26,10 +26,18 @@ export function Curvy() {
         <div className="lg:col-span-6 lg:col-start-7">
           <p className="t-label text-magenta-glow">{c.eyebrow}</p>
           <SplitReveal as="h2" id="curvy-title" className="t-display mt-5 text-ivory">
-            Specializzati nella linea <span className="italic text-magenta-glow">curvy</span>
+            La moda <span className="italic text-magenta-glow">Curvy</span>
           </SplitReveal>
-          <p className="mt-8 max-w-[26ch] font-display text-[clamp(1.5rem,1.15rem+1.2vw,2.2rem)] italic leading-tight text-ivory">{c.lead}</p>
-          <p className="t-lead measure mt-6 text-ivory-dim">{c.body}</p>
+          <p className="mt-4 font-display text-[clamp(1.5rem,1.15rem+1.2vw,2.2rem)] italic leading-tight text-ivory">{c.subtitle}</p>
+          <p className="t-lead measure mt-8 text-ivory">{c.lead}</p>
+          <div className="mt-5 space-y-4 text-ivory-dim">
+            {c.paragraphs.map((p) => (
+              <p key={p.slice(0, 24)} className="measure">
+                {p}
+              </p>
+            ))}
+          </div>
+          <p className="mt-8 max-w-[44ch] border-l border-magenta-glow pl-5 font-display text-[clamp(1.2rem,1rem+0.6vw,1.5rem)] italic leading-snug text-ivory">{c.closing}</p>
 
           <FadeUp as="ul" stagger className="mt-12 grid grid-cols-1 gap-px border border-[var(--line-dark)] bg-[var(--line-dark)] sm:grid-cols-2">
             {c.sizes.map((s) => (

@@ -7,6 +7,8 @@ export type Category = {
   images: string[];
   message: string;
   sizes?: { from: string; to: string };
+  /** Italic line under the heading (the client's "Title: subtitle"). */
+  subtitle?: string;
   /** Text-only categories: what you find in the shop, set as a list. */
   items?: string[];
 };
@@ -15,8 +17,10 @@ export type Department = {
   slug: string;
   title: string;
   seo: { title: string; description: string };
-  intro: string;
-  sizes: { from: string; to: string; text: string; unit?: string };
+  /** Italic line under the department title. */
+  tagline?: string;
+  intro: string[];
+  sizes: { from: string; to: string; text: string[]; title?: string; unit?: string };
   heroImage: string;
   brands?: string;
   categories: Category[];

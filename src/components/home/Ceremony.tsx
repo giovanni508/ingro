@@ -109,15 +109,19 @@ export function Ceremony() {
             <div className="pointer-events-none absolute -top-[12%] left-1/2 h-[60%] w-[70%] -translate-x-1/2 bg-[linear-gradient(180deg,rgb(255_236_214/0.18),transparent)] mix-blend-screen [clip-path:polygon(44%_0,56%_0,100%_100%,0_100%)]" aria-hidden="true" />
           </div>
 
-          <div className="relative col-span-3 col-start-10 h-[min(60svh,520px)]">
-            <div className="absolute -left-8 top-0 h-full w-px bg-[var(--line-dark)]" aria-hidden="true">
+          <div className="relative col-span-4 col-start-9 h-[min(72svh,620px)] pl-6">
+            <div className="absolute left-0 top-0 h-full w-px bg-[var(--line-dark)]" aria-hidden="true">
               <span data-dot className="absolute -left-[3px] top-0 size-[7px] rounded-full bg-magenta-glow shadow-[0_0_16px_4px_rgb(229_9_127/0.6)]" />
             </div>
             <ol className="relative h-full">
               {c.steps.map((s, i) => (
                 <li key={s.title} data-step className="absolute inset-x-0 top-1/2 -translate-y-1/2">
-                  <p className="font-display text-[clamp(2rem,1.4rem+1.4vw,3rem)] italic leading-[1.05] text-ivory">{s.title}</p>
-                  <p className="mt-4 text-ivory-dim">{s.text}</p>
+                  <p className="font-display text-[clamp(1.7rem,1.1rem+1.1vw,2.5rem)] italic leading-[1.08] text-ivory">{s.title}</p>
+                  <div className="mt-4 space-y-3 text-[0.9375rem] leading-relaxed text-ivory-dim">
+                    {s.text.map((t) => (
+                      <p key={t.slice(0, 24)}>{t}</p>
+                    ))}
+                  </div>
                   <p className="t-label mt-6 text-ivory-dim">
                     <span className="sr-only">Passo </span>
                     {i + 1} di {c.steps.length}
@@ -147,7 +151,11 @@ export function Ceremony() {
                   </div>
                   <div>
                     <p className="font-display text-3xl italic text-ivory">{s.title}</p>
-                    <p className="mt-2 text-ivory-dim">{s.text}</p>
+                    <div className="mt-3 space-y-3 text-ivory-dim">
+                      {s.text.map((t) => (
+                        <p key={t.slice(0, 24)}>{t}</p>
+                      ))}
+                    </div>
                   </div>
                 </li>
               );

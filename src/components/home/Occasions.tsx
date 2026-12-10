@@ -146,8 +146,15 @@ export function Occasions() {
           </div>
           <div className="mt-7 grid gap-6 xl:grid-cols-[1fr_auto] xl:items-end" aria-live="polite">
             <div>
-              <p className="font-display text-2xl italic text-ivory">{item.label}</p>
-              <p className="mt-2 max-w-[44ch] text-ivory-dim">{item.text}</p>
+              <p className="font-display text-2xl italic text-ivory">
+                {item.title}
+                {item.subtitle ? <span className="block text-xl text-ivory-dim">{item.subtitle}</span> : null}
+              </p>
+              <div className="mt-3 max-w-[48ch] space-y-3 text-ivory-dim">
+                {item.text.map((t) => (
+                  <p key={t.slice(0, 24)}>{t}</p>
+                ))}
+              </div>
             </div>
             <Button href={whatsappHref(item.message)} variant="primary" cursor="Scriveteci" icon={<WhatsappLogo size={18} aria-hidden="true" />}>
               Chiedete su WhatsApp

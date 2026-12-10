@@ -190,5 +190,13 @@
   "alt": "L'interno del negozio Ingromoda: stender di giacche e cappotti, il bancone e una cliente",
   "look": "cliente",
   "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMAAgAA4BaJQBOgMWWrNY2yWAA/uuF/6dJamu6lptCQ0TPQtvUG0mo+88faLD+Sou2DV9UZs6lro/I8/O5Gi3zqrezYVOAAAA="
+ },
+ "u-navigare": {
+  "src": "/media/uomo/navigare-maglia-blu-zip.jpg",
+  "width": 851,
+  "height": 315,
+  "alt": "Navigare sportswear: maglia blu con zip e giacca sportiva, in una via del centro storico",
+  "look": "cliente",
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMAAQAA4BaJaACdEf/gY5chYAA4dzxu/agsbz70dnHUvNForKceWU2RjLn0SNY7JQ3VXdAAAA="
  }
 }
